@@ -1,6 +1,5 @@
 import { useEffect, useRef, useState, useCallback } from 'react';
 import L from 'leaflet';
-import 'leaflet/dist/leaflet.css';
 import { X, Shield, ChevronUp, ChevronDown } from 'lucide-react';
 import { haversineKm, destPoint, pointInPolygon } from '../../lib/radar';
 import { fireWindAt } from '../../data/scenarios';
