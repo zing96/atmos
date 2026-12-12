@@ -1,6 +1,5 @@
 import { useEffect, useRef, useState, useCallback } from 'react';
 import L from 'leaflet';
-import 'leaflet/dist/leaflet.css';
 import { History, Radio, TrendingUp } from 'lucide-react';
 import { RadarOverlay } from '../../lib/RadarOverlay';
 import { haversineKm, destPoint } from '../../lib/radar';
